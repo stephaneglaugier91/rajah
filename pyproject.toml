@@ -1,0 +1,21 @@
+[project]
+name = "rajah"
+version = "0.1.0"
+description = "Declarative API for aggregating Pandas DataFrames"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.28,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "mypy==1.19.1",
+    "pandas-stubs==3.0.0.260204",
+    "ruff==0.15.2",
+]
